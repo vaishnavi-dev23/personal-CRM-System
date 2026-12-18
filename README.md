@@ -57,5 +57,9 @@ Configure your MySQL database credentials in the database connection utility bef
 6. Open the application in your browser.
 
 ## Author
+## Internship Details
 
+- Organization: CODTECH
+- Intern ID: CIS903
+- Task: Task 2 – Personal CRM System
 Developed as part of the CODTECH Internship Task 2.
